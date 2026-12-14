@@ -6,17 +6,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Demonstração visual do catálogo O Pico Headshop.">
+    <meta name="description" content="Demonstração visual do projeto O Pico Headshop.">
 
-    <title>O Pico | Demonstração</title>
+    <meta name="robots" content="noindex, nofollow">
 
-    <!-- Fontes -->
+    <title>O Pico Headshop | Demonstração</title>
+
+    <!-- Conexão com Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;600;700;800&family=Rye&display=swap" rel="stylesheet">
+    <!-- Tipografia -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rye&display=swap" rel="stylesheet">
 
-    <!-- CSS -->
+    <!-- Folha de estilos -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -24,7 +27,7 @@
 
     <!-- AVISO DE DEMONSTRAÇÃO -->
     <div class="demo-bar">
-        SITE DEMONSTRATIVO — PRODUTOS FICTÍCIOS
+        DEMONSTRAÇÃO VISUAL • PRODUTOS FICTÍCIOS • NÃO COMERCIAL
     </div>
 
     <!-- CABEÇALHO -->
@@ -32,37 +35,189 @@
 
         <div class="header-container">
 
-            <!-- LOGOTIPO PROVISÓRIO -->
-            <a href="#" class="logo">
+            <a href="#inicio" class="logo" aria-label="O Pico, início">
+
                 <span class="logo-name">O PICO</span>
                 <span class="logo-subtitle">HEADSHOP</span>
+
             </a>
 
-            <!-- NAVEGAÇÃO -->
-            <nav class="navigation">
+            <nav class="navigation" aria-label="Navegação principal">
+
                 <a href="#inicio">Início</a>
                 <a href="#categorias">Categorias</a>
                 <a href="#catalogo">Catálogo</a>
+
             </nav>
 
-            <!-- BOTÃO DE DESTAQUE -->
             <a href="#catalogo" class="header-button">
                 EXPLORAR
+                <span>↗</span>
             </a>
 
         </div>
 
     </header>
 
+
     <!-- CONTEÚDO PRINCIPAL -->
     <main>
 
-        <section id="inicio" class="hero-placeholder">
-            <h1>O PICO HEADSHOP</h1>
-            <p>Vitrine demonstrativa em desenvolvimento.</p>
+        <!-- HERO / APRESENTAÇÃO -->
+        <section class="hero" id="inicio">
+
+            <div class="hero-container">
+
+                <!-- TEXTO PRINCIPAL -->
+                <div class="hero-content">
+
+                    <div class="hero-tag">
+                        <span class="tag-dot"></span>
+                        PERSONALIDADE E VARIEDADE
+                    </div>
+
+                    <h1>
+                        VARIEDADE
+                        <span>QUE FAZ</span>
+                        A DIFERENÇA<span class="orange-dot">.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Uma seleção de acessórios e itens para quem
+                        procura variedade, personalidade e estilo.
+                    </p>
+
+                    <a href="#catalogo" class="hero-button">
+                        EXPLORAR CATÁLOGO
+                        <span>↗</span>
+                    </a>
+
+                    <div class="hero-note">
+                        <span>01</span>
+                        <span>DEMONSTRAÇÃO EM DESENVOLVIMENTO</span>
+                    </div>
+
+                </div>
+
+
+                <!-- COMPOSIÇÃO GRÁFICA PROVISÓRIA -->
+                <div class="hero-visual">
+
+                    <div class="visual-frame">
+
+                        <span class="visual-top">
+                            EST. • CONCEITO VISUAL
+                        </span>
+
+                        <div class="visual-center">
+
+                            <span class="visual-decoration">✳</span>
+
+                            <span class="visual-title">
+                                O<br>PICO
+                            </span>
+
+                            <span class="visual-subtitle">
+                                HEADSHOP
+                            </span>
+
+                            <div class="visual-line"></div>
+
+                            <span class="visual-caption">
+                                VARIEDADE QUE FAZ A DIFERENÇA
+                            </span>
+
+                        </div>
+
+                        <span class="visual-bottom">
+                            VITRINE DEMONSTRATIVA
+                        </span>
+
+                    </div>
+
+                    <div class="visual-sticker">
+                        <span>O</span>
+                        <strong>PICO</strong>
+                        <small>DEMO</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom-line"></div>
+
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="categories-section" id="categorias">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">EXPLORE</span>
+                    <h2>UNIVERSO <span>O PICO</span></h2>
+                </div>
+
+                <p>
+                    Categorias demonstrativas.
+                    Conteúdo fictício, sujeito à aprovação.
+                </p>
+
+            </div>
+
+            <div class="category-placeholder">
+
+                <div class="category-number">01</div>
+
+                <div>
+                    <h3>CATEGORIAS</h3>
+                    <p>Área reservada para organização do catálogo.</p>
+                </div>
+
+                <span class="category-arrow">↗</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATÁLOGO DEMONSTRATIVO -->
+        <section class="catalog-section" id="catalogo">
+
+            <span class="section-eyebrow">VITRINE DEMONSTRATIVA</span>
+
+            <h2>O CATÁLOGO <span>VEM AÍ.</span></h2>
+
+            <p>
+                Esta área receberá a apresentação dos produtos
+                demonstrativos e, futuramente, os itens aprovados.
+            </p>
+
+            <div class="catalog-notice">
+                NENHUM PRODUTO REAL ESTÁ SENDO COMERCIALIZADO NESTA DEMONSTRAÇÃO.
+            </div>
+
         </section>
 
     </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <a href="#inicio" class="footer-logo">
+            O PICO
+        </a>
+
+        <p>
+            Projeto de demonstração visual em desenvolvimento.
+        </p>
+
+        <span>© 2026 • VERSÃO DEMONSTRATIVA</span>
+
+    </footer>
 
 </body>
 </html>
