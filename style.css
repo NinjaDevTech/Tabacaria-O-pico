@@ -1,64 +1,157 @@
 
 /* ========================================
-   O PICO HEADSHOP
-   Demonstração visual
+   8. AVISO DE DEMONSTRAÇÃO
    ======================================== */
 
-/* 1. FONTES */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rye&display=swap');
-
-
-/* 2. VARIÁVEIS DE CORES */
-:root {
-    --verde-escuro: #087D36;
-    --verde-vivo: #65BD45;
-    --laranja: #E66A37;
-    --preto-verde: #101410;
-    --bege: #E5D5B7;
-    --branco: #F5F5F0;
-
-    --fonte-titulo: 'Rye', serif;
-    --fonte-texto: 'Inter', sans-serif;
+.demo-bar {
+    background-color: var(--laranja);
+    color: var(--preto-verde);
+    text-align: center;
+    padding: 8px 12px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
 }
 
 
-/* 3. RESET GERAL */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+/* ========================================
+   9. CABEÇALHO
+   ======================================== */
 
-
-/* 4. CONFIGURAÇÕES DO DOCUMENTO */
-html {
-    scroll-behavior: smooth;
-}
-
-body {
+.header {
     background-color: var(--preto-verde);
-    color: var(--branco);
-    font-family: var(--fonte-texto);
-    line-height: 1.6;
+    border-bottom: 1px solid rgba(229, 213, 183, 0.15);
+    padding: 18px 5%;
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
 }
 
 
-/* 5. TÍTULOS */
-h1, h2, h3 {
+/* LOGOTIPO */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1;
+}
+
+.logo-name {
     font-family: var(--fonte-titulo);
-    font-weight: 400;
+    font-size: 27px;
+    color: var(--bege);
+    letter-spacing: 2px;
+}
+
+.logo-subtitle {
+    color: var(--verde-vivo);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-top: 6px;
 }
 
 
-/* 6. LINKS */
-a {
-    color: inherit;
-    text-decoration: none;
+/* NAVEGAÇÃO */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navigation a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--bege);
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: var(--verde-vivo);
 }
 
 
-/* 7. IMAGENS */
-img {
-    max-width: 100%;
-    display: block;
+/* BOTÃO */
+
+.header-button {
+    background-color: var(--verde-vivo);
+    color: var(--preto-verde);
+
+    padding: 12px 22px;
+    border-radius: 3px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    transition: background-color 0.3s ease;
+}
+
+.header-button:hover {
+    background-color: var(--bege);
+}
+
+
+/* ========================================
+   10. ÁREA PROVISÓRIA DO INÍCIO
+   ======================================== */
+
+.hero-placeholder {
+    min-height: 350px;
+    padding: 80px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-placeholder h1 {
+    color: var(--bege);
+    font-size: clamp(30px, 5vw, 55px);
+}
+
+.hero-placeholder p {
+    color: var(--verde-vivo);
+    margin-top: 15px;
+}
+
+
+/* ========================================
+   11. RESPONSIVIDADE
+   ======================================== */
+
+@media (max-width: 700px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-placeholder {
+        min-height: 280px;
+    }
+
 }
